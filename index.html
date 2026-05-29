@@ -1,0 +1,244 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+<title>Los Temos Taquería — Goat & Beef Birria · Salem, OR</title>
+<meta name="description" content="Michoacán-style birria de chivo (goat) and beef birria, quesabirria, menudo and handmade tortillas at Los Temos Taquería on Portland Rd NE, Salem. Menu, hours, location and online order." />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Hanken+Grotesk:ital,wght@0,300..800;1,400..600&display=swap" rel="stylesheet" />
+<style>
+  :root{
+    --cream:    oklch(0.965 0.018 80);
+    --cream-2:  oklch(0.935 0.026 70);
+    --ink:      oklch(0.215 0.026 38);
+    --ink-soft: oklch(0.40 0.032 36);
+    --terra:    oklch(0.55 0.17 34);
+    --terra-dk: oklch(0.47 0.16 32);
+    --agave:    oklch(0.52 0.09 145);
+    --line:     oklch(0.30 0.02 40 / 0.16);
+    --maxw: 1180px;
+    --gut: clamp(1.15rem, 4vw, 3.4rem);
+  }
+  *{ box-sizing:border-box; margin:0; padding:0; }
+  html{ scroll-behavior:smooth; -webkit-text-size-adjust:100%; }
+  body{ background:var(--cream); color:var(--ink); font-family:"Hanken Grotesk", system-ui, sans-serif; font-weight:400; line-height:1.55; -webkit-font-smoothing:antialiased; overflow-x:hidden; }
+  body::before{ content:""; position:fixed; inset:0; z-index:1; pointer-events:none; opacity:0.035; mix-blend-mode:multiply; background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='180' height='180'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='2'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E"); }
+  a{ color:inherit; }
+  img{ display:block; width:100%; height:100%; object-fit:cover; }
+
+  header.bar{ position:sticky; top:0; z-index:40; background:oklch(0.965 0.018 80 / 0.86); backdrop-filter:blur(10px); border-bottom:1px solid var(--line); }
+  .bar-in{ max-width:var(--maxw); margin:0 auto; padding:0.7rem var(--gut); display:flex; align-items:center; justify-content:space-between; gap:1rem; }
+  .logo{ font-family:"Anton",sans-serif; text-transform:uppercase; font-size:clamp(1.15rem,2vw,1.5rem); letter-spacing:0.02em; }
+  .logo b{ color:var(--terra); }
+  .bar-links{ display:flex; align-items:center; gap:clamp(1rem,2.4vw,2rem); }
+  .bar-links a.lnk{ font-size:0.82rem; font-weight:600; text-decoration:none; color:var(--ink-soft); transition:color .35s; }
+  .bar-links a.lnk:hover{ color:var(--terra); }
+  @media (max-width:720px){ .bar-links a.lnk{ display:none; } }
+  .btn{ font-weight:700; font-size:0.85rem; text-decoration:none; border-radius:999px; padding:0.7rem 1.25rem; background:var(--terra); color:var(--cream); transition:transform .5s cubic-bezier(.16,1,.3,1), background .4s; white-space:nowrap; box-shadow:0 6px 20px -8px var(--terra-dk); }
+  .btn:hover{ transform:translateY(-2px); background:var(--terra-dk); }
+  .btn.ghost{ background:transparent; color:var(--ink); box-shadow:none; border:1.5px solid var(--line); }
+  .btn.ghost:hover{ border-color:var(--terra); color:var(--terra); transform:translateY(-2px); }
+
+  .hero{ max-width:var(--maxw); margin:0 auto; padding:clamp(1.4rem,3vw,2.6rem) var(--gut) 0; }
+  .hero-grid{ display:grid; grid-template-columns:1.05fr 1fr; gap:clamp(1.2rem,3vw,2.6rem); align-items:stretch; }
+  @media (max-width:840px){ .hero-grid{ grid-template-columns:1fr; } }
+  .hero-copy{ display:flex; flex-direction:column; justify-content:center; padding:1rem 0 1.5rem; }
+  .eyebrow{ display:inline-flex; align-items:center; gap:.6rem; font-size:.72rem; font-weight:700; letter-spacing:.2em; text-transform:uppercase; color:var(--terra); margin-bottom:1.1rem; }
+  .eyebrow::before{ content:""; width:26px; height:2px; background:var(--terra); border-radius:2px; }
+  .hero h1{ font-family:"Anton",sans-serif; text-transform:uppercase; font-weight:400; font-size:clamp(2.9rem,8vw,5.6rem); line-height:1.04; letter-spacing:0.005em; }
+  .hero h1 em{ font-style:normal; color:var(--terra); display:block; }
+  .hero p.sub{ margin-top:1.1rem; max-width:45ch; font-size:clamp(1rem,1.4vw,1.18rem); color:var(--ink-soft); }
+  .hero-cta{ margin-top:1.7rem; display:flex; gap:.8rem; flex-wrap:wrap; align-items:center; }
+  .openpill{ display:inline-flex; align-items:center; gap:.5rem; font-size:.8rem; font-weight:600; color:var(--ink-soft); }
+  .dot{ width:8px; height:8px; border-radius:50%; background:var(--agave); box-shadow:0 0 0 3px oklch(0.52 0.09 145 / 0.2); }
+  .hero-photo{ position:relative; border-radius:14px; overflow:hidden; min-height:clamp(260px,42vw,460px); background:var(--cream-2); }
+  .hero-photo::after{ content:""; position:absolute; inset:0; background:linear-gradient(180deg, transparent 55%, oklch(0.215 0.026 38 / 0.32)); }
+  .hero-photo .tag{ position:absolute; left:14px; bottom:12px; z-index:2; color:var(--cream); font-size:.78rem; font-weight:600; letter-spacing:.04em; text-shadow:0 1px 8px rgba(0,0,0,.5); }
+
+  .strip{ max-width:var(--maxw); margin:clamp(2.2rem,5vw,3.6rem) auto 0; padding:0 var(--gut); }
+  .strip-row{ display:grid; grid-template-columns:repeat(3,1fr); gap:1px; background:var(--line); border:1px solid var(--line); border-radius:12px; overflow:hidden; }
+  @media (max-width:600px){ .strip-row{ grid-template-columns:1fr; } }
+  .strip-row > div{ background:var(--cream); padding:clamp(1rem,2.4vw,1.6rem); }
+  .strip-row h4{ font-size:.72rem; font-weight:700; letter-spacing:.16em; text-transform:uppercase; color:var(--terra); margin-bottom:.35rem; }
+  .strip-row p{ font-size:.95rem; color:var(--ink-soft); }
+  .strip-row b{ color:var(--ink); }
+
+  section{ scroll-margin-top:80px; }
+  .menu{ max-width:var(--maxw); margin:0 auto; padding:clamp(3rem,7vw,6rem) var(--gut); }
+  .sec-title{ display:flex; align-items:flex-end; justify-content:space-between; gap:1rem; margin-bottom:2rem; border-bottom:2px solid var(--ink); padding-bottom:.7rem; }
+  .sec-title h2{ font-family:"Anton",sans-serif; text-transform:uppercase; font-weight:400; font-size:clamp(2rem,5vw,3.4rem); line-height:1; }
+  .sec-title .note{ font-size:.8rem; color:var(--ink-soft); font-weight:600; text-align:right; }
+  .menu-cols{ display:grid; grid-template-columns:1fr 1fr; gap:clamp(1.6rem,4vw,4rem); }
+  @media (max-width:760px){ .menu-cols{ grid-template-columns:1fr; gap:2.2rem; } }
+  .mgroup h3{ font-family:"Anton",sans-serif; text-transform:uppercase; font-weight:400; font-size:1.15rem; letter-spacing:.04em; color:var(--terra); margin:0 0 .2rem; }
+  .mgroup .ghint{ font-size:.78rem; color:var(--ink-soft); margin-bottom:1rem; }
+  .item{ display:grid; grid-template-columns:1fr auto; gap:.4rem 1rem; padding:.7rem 0; border-bottom:1px dashed var(--line); align-items:baseline; }
+  .item .nm{ font-weight:600; }
+  .item .nm .v{ font-size:.66rem; font-weight:700; letter-spacing:.08em; color:var(--agave); border:1px solid var(--agave); border-radius:4px; padding:1px 4px; margin-left:.4rem; vertical-align:middle; }
+  .item .pr{ font-weight:700; color:var(--terra); font-variant-numeric:tabular-nums; }
+  .item .de{ grid-column:1 / -1; font-size:.88rem; color:var(--ink-soft); }
+
+  .gallery{ max-width:var(--maxw); margin:0 auto; padding:0 var(--gut) clamp(2rem,5vw,4rem); }
+  .gal-grid{ display:grid; grid-template-columns:repeat(4,1fr); gap:.6rem; }
+  @media (max-width:760px){ .gal-grid{ grid-template-columns:repeat(2,1fr); } }
+  .gal-grid div{ position:relative; border-radius:10px; overflow:hidden; aspect-ratio:1; background:var(--cream-2); }
+
+  .visit{ background:var(--ink); color:var(--cream); }
+  .visit-in{ max-width:var(--maxw); margin:0 auto; padding:clamp(3rem,6vw,5rem) var(--gut); display:grid; grid-template-columns:1fr 1.1fr; gap:clamp(1.5rem,4vw,3.5rem); align-items:center; }
+  @media (max-width:840px){ .visit-in{ grid-template-columns:1fr; } }
+  .visit h2{ font-family:"Anton",sans-serif; text-transform:uppercase; font-weight:400; font-size:clamp(2rem,5vw,3.4rem); line-height:1.02; margin-bottom:1.4rem; }
+  .visit h2 em{ font-style:normal; color:var(--terra); }
+  .vrow{ display:flex; gap:.8rem; padding:.9rem 0; border-top:1px solid oklch(0.965 0.018 80 / 0.14); font-size:.98rem; }
+  .vrow .k{ width:84px; flex:none; color:oklch(0.965 0.018 80 / 0.55); font-weight:600; font-size:.78rem; letter-spacing:.12em; text-transform:uppercase; padding-top:.15rem; }
+  .vrow a{ color:var(--cream); text-decoration:none; border-bottom:1px solid transparent; transition:border-color .3s; }
+  .vrow a:hover{ border-color:var(--terra); }
+  .hours-tbl{ width:100%; }
+  .map{ border-radius:14px; overflow:hidden; min-height:300px; border:1px solid oklch(0.965 0.018 80 / 0.14); }
+  .map iframe{ width:100%; height:100%; min-height:300px; border:0; filter:grayscale(0.25) contrast(1.02); }
+
+  footer{ background:var(--ink); color:oklch(0.965 0.018 80 / 0.7); border-top:1px solid oklch(0.965 0.018 80 / 0.12); }
+  .foot{ max-width:var(--maxw); margin:0 auto; padding:2rem var(--gut); display:flex; justify-content:space-between; gap:1rem; flex-wrap:wrap; font-size:.82rem; }
+  .foot a{ color:var(--cream); text-decoration:none; }
+  .foot .note{ max-width:42ch; }
+
+  .mobar{ position:fixed; left:0; right:0; bottom:0; z-index:50; display:none; padding:.7rem var(--gut) calc(.7rem + env(safe-area-inset-bottom)); background:oklch(0.965 0.018 80 / 0.92); backdrop-filter:blur(10px); border-top:1px solid var(--line); gap:.6rem; }
+  .mobar .btn{ flex:1; text-align:center; padding:.85rem; }
+  @media (max-width:720px){ .mobar{ display:flex; } body{ padding-bottom:5rem; } }
+
+  [data-rv]{ opacity:0; transform:translateY(22px); transition:opacity .8s cubic-bezier(.16,1,.3,1), transform .8s cubic-bezier(.16,1,.3,1); }
+  [data-rv].in{ opacity:1; transform:none; }
+  @media (prefers-reduced-motion:reduce){ [data-rv]{ opacity:1; transform:none; } html{ scroll-behavior:auto; } }
+</style>
+</head>
+<body>
+
+<!-- ORDER_URL = their existing DoorDash (pattern a). No payments handled here. Outreach channel = Facebook (no IG). -->
+<header class="bar">
+  <div class="bar-in">
+    <div class="logo">Los <b>Temos</b></div>
+    <nav class="bar-links">
+      <a class="lnk" href="#menu">Menu</a>
+      <a class="lnk" href="#visit">Hours &amp; Location</a>
+      <a class="lnk" href="tel:+15034636822">(503) 463-6822</a>
+      <a class="btn" href="https://www.doordash.com/store/los-temos-taqueria-salem-37662833/" target="_blank" rel="noopener">Order Online</a>
+    </nav>
+  </div>
+</header>
+
+<section class="hero">
+  <div class="hero-grid">
+    <div class="hero-copy">
+      <span class="eyebrow">Birría Michoacána · Goat &amp; Beef · NE Salem</span>
+      <h1>Braised goat<br><em>birria.</em></h1>
+      <p class="sub">Michoacán-style birria de chivo and res, slow-cooked with rich consommé, on tortillas pressed by hand. The only braised goat tacos in Salem, on Portland Road.</p>
+      <div class="hero-cta">
+        <a class="btn" href="https://www.doordash.com/store/los-temos-taqueria-salem-37662833/" target="_blank" rel="noopener">Order Online →</a>
+        <a class="btn ghost" href="#menu">See the menu</a>
+        <span class="openpill"><span class="dot"></span> Open now · til 4:00 PM</span>
+      </div>
+    </div>
+    <div class="hero-photo" data-rv>
+      <img alt="Plate of birria de chivo, braised goat, in red consommé" loading="eager" src="lt-hero.png" />
+      <span class="tag">Birria de chivo — braised goat, only in Salem</span>
+    </div>
+  </div>
+</section>
+
+<div class="strip">
+  <div class="strip-row" data-rv>
+    <div><h4>Pickup &amp; Delivery</h4><p>Order on <b>DoorDash</b>, or come grab it fresh off Portland Rd.</p></div>
+    <div><h4>Open Daily</h4><p><b>Mon–Fri 10–4</b>, Sat &amp; Sun 7–4. Breakfast birria on weekends.</p></div>
+    <div><h4>Find Us</h4><p><b>7000 Portland Rd NE</b>, Salem. Across I-5 from Keizer Station.</p></div>
+  </div>
+</div>
+
+<section class="menu" id="menu">
+  <div class="sec-title" data-rv>
+    <h2>The Menu</h2>
+    <div class="note">Birria served with consommé<br>Tortillas pressed by hand</div>
+  </div>
+  <div class="menu-cols">
+    <div>
+      <div class="mgroup" data-rv>
+        <h3>Birria</h3>
+        <div class="ghint">Slow-braised, served with a cup of consommé for dipping.</div>
+        <div class="item"><span class="nm">Birria de Chivo <span class="v">Goat</span></span><span class="pr">$16</span><span class="de">Braised goat in red consommé, onion, cilantro, tortillas. The Salem original.</span></div>
+        <div class="item"><span class="nm">Birria de Res <span class="v">Beef</span></span><span class="pr">$15</span><span class="de">Slow-braised beef, consommé, onion, cilantro.</span></div>
+        <div class="item"><span class="nm">Quesabirria <span class="v">3 pc</span></span><span class="pr">$14</span><span class="de">Cheese-crisped corn tortillas, birria, consommé to dip.</span></div>
+        <div class="item"><span class="nm">Menudo <span class="v">Wknd</span></span><span class="pr">$13</span><span class="de">Red tripe &amp; hominy soup. Saturdays and Sundays.</span></div>
+      </div>
+    </div>
+    <div>
+      <div class="mgroup" data-rv>
+        <h3>Tacos &amp; Burritos</h3>
+        <div class="ghint">On house-made tortillas, pressed to order.</div>
+        <div class="item"><span class="nm">Street Tacos</span><span class="pr">$3</span><span class="de">Choice of meat, onion, cilantro, salsa. Each.</span></div>
+        <div class="item"><span class="nm">Flour Burrito</span><span class="pr">$11</span><span class="de">Beans, rice, your meat, lettuce, pico, cheese, crema.</span></div>
+        <div class="item"><span class="nm">Quesadilla</span><span class="pr">$10</span><span class="de">Corn or flour, melted cheese, choice of meat.</span></div>
+      </div>
+      <div class="mgroup" data-rv style="margin-top:2rem">
+        <h3>Drinks</h3>
+        <div class="item"><span class="nm">Agua Fresca <span class="v">N/A</span></span><span class="pr">$4</span><span class="de">Horchata, jamaica, or the day's fruit.</span></div>
+        <div class="item"><span class="nm">Jarritos / Mexican Coke</span><span class="pr">$3</span><span class="de">Cane-sugar sodas, glass bottle.</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="gallery">
+  <div class="gal-grid" data-rv>
+    <div><img alt="Quesabirria tacos with consommé" loading="lazy" src="lt-quesabirria.png"></div>
+    <div><img alt="Bowl of menudo" loading="lazy" src="lt-menudo.png"></div>
+    <div><img alt="Goat birria plate" loading="lazy" src="lt-hero.png"></div>
+    <div><img alt="Los Temos taquería storefront" loading="lazy" src="lt-storefront.png"></div>
+  </div>
+</div>
+
+<section class="visit" id="visit">
+  <div class="visit-in">
+    <div data-rv>
+      <h2>Come <em>hungry.</em></h2>
+      <div class="hours-tbl">
+        <div class="vrow"><span class="k">Mon–Fri</span><span>10:00 AM – 4:00 PM</span></div>
+        <div class="vrow"><span class="k">Sat–Sun</span><span>7:00 AM – 4:00 PM</span></div>
+        <div class="vrow"><span class="k">Find us</span><span><a href="https://maps.google.com/?q=7000+Portland+Rd+NE+Salem+OR" target="_blank" rel="noopener">7000 Portland Rd NE, Salem, OR</a></span></div>
+        <div class="vrow"><span class="k">Call</span><span><a href="tel:+15034636822">(503) 463-6822</a></span></div>
+      </div>
+      <div style="margin-top:1.6rem; display:flex; gap:.7rem; flex-wrap:wrap">
+        <a class="btn" href="https://www.doordash.com/store/los-temos-taqueria-salem-37662833/" target="_blank" rel="noopener">Order Online</a>
+        <a class="btn ghost" style="color:var(--cream);border-color:oklch(0.965 0.018 80 / 0.3)" href="https://maps.google.com/?q=7000+Portland+Rd+NE+Salem+OR" target="_blank" rel="noopener">Get directions</a>
+      </div>
+    </div>
+    <div class="map" data-rv>
+      <iframe title="Map to Los Temos Taquería" loading="lazy" referrerpolicy="no-referrer-when-downgrade" src="https://www.google.com/maps?q=7000+Portland+Rd+NE+Salem+OR&output=embed"></iframe>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="foot">
+    <div>
+      <div class="logo" style="color:var(--cream);margin-bottom:.4rem">Los <b>Temos</b></div>
+      <p class="note">Los Temos Taquería · Salem, OR. Online ordering via DoorDash. Family-owned, Michoacán-style birria.</p>
+    </div>
+    <div style="text-align:right">
+      <a href="tel:+15034636822">(503) 463-6822</a><br>
+      7000 Portland Rd NE, Salem<br>
+      <a href="https://www.facebook.com/p/Los-TEMOS-Taqueria-_-100067810566357/" target="_blank" rel="noopener">Facebook</a>
+    </div>
+  </div>
+</footer>
+
+<div class="mobar">
+  <a class="btn ghost" href="tel:+15034636822">Call</a>
+  <a class="btn" href="https://www.doordash.com/store/los-temos-taqueria-salem-37662833/" target="_blank" rel="noopener">Order Online</a>
+</div>
+
+<script>
+  const io = new IntersectionObserver((es)=>{es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target);}})},{threshold:0.12});
+  document.querySelectorAll('[data-rv]').forEach(el=>io.observe(el));
+</script>
+</body>
+</html>
